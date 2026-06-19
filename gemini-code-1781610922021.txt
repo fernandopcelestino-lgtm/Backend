@@ -1,0 +1,9 @@
+meu-software-oficina/
+├── src/
+│   ├── config/          # Conexão com o Banco de Dados (Supabase/PostgreSQL)
+│   ├── controllers/     # Recebe as requisições da internet (Validação de entrada)
+│   ├── services/        # Regras de negócio (Salva, edita, busca no banco)
+│   ├── routes/          # Definição dos caminhos da API (URLs)
+│   └── server.ts        # Arquivo principal que inicializa o servidor
+├── package.json
+└── tsconfig.json
